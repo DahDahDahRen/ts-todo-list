@@ -103,7 +103,7 @@
       <!-- Main Content -->
       <main>
         <!-- Metric Container -->
-        <div class="metric-container">
+        <div class="metric-container mb-6">
           <!-- Metric content -->
           <div class="content w-5xl m-auto">
             <!-- Metric Layout -->
@@ -189,6 +189,112 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+
+        <!-- Task Form -->
+        <div class="form-container">
+          <div class="content w-5xl m-auto p-6">
+            <!-- Form container and layout container -->
+            <form action="" class="grid grid-cols-12 gap-3">
+              <!-- Task Input -->
+              <div class="col-span-5">
+                <label for="task-input">
+                  <span
+                    class="text-xs leading-none font-medium tracking-[0.25px] mb-1"
+                    >Task or habit title:</span
+                  >
+
+                  <input
+                    type="text"
+                    id="task-input"
+                    class="block w-full py-2 px-3 border rounded-lg border-slate-400 focus:outline-none text-sm"
+                    placeholder="e.g., Write TypeScript type guards"
+                  />
+                </label>
+              </div>
+
+              <!-- Due date input -->
+              <div class="col-span-2">
+                <label for="date-input">
+                  <span
+                    class="text-xs leading-none font-medium tracking-[0.25px] mb-1"
+                    >Due Date:</span
+                  >
+
+                  <input
+                    type="date"
+                    id="date-input"
+                    placeholder="11/29/2026"
+                    class="block w-full py-2 px-3 border rounded-lg border-slate-400 focus:outline-none text-sm"
+                  />
+                </label>
+              </div>
+
+              <!-- Priority input -->
+              <div class="col-span-2">
+                <label for="priority-select">
+                  <span
+                    class="text-xs leading-none font-medium tracking-[0.25px] mb-1"
+                    >Priority:</span
+                  >
+
+                  <select
+                    class="block w-full py-2 px-3 border rounded-lg border-slate-400 focus:outline-none text-sm"
+                    name="priorities"
+                    id="priority-select"
+                  >
+                    <option value="">Select priority</option>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Recurrence option input -->
+              <div class="col-span-2">
+                <label for="recurrence-select">
+                  <span
+                    class="text-xs leading-none font-medium tracking-[0.25px] mb-1"
+                    >Recurrence:</span
+                  >
+
+                  <select
+                    name="recurrence"
+                    id="recurrent-select"
+                    class="block w-full py-2 px-3 border rounded-lg border-slate-400 focus:outline-none text-sm"
+                  >
+                    <option value="">Select recurrence</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="one-off task">One-off task</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Button submit -->
+              <div class="col-span-1 flex justify-center items-end">
+                <button
+                  class="btn-submit bg-emerald-900 h-8 w-17 py-4 rounded-lg cursor-pointer flex justify-center items-center"
+                >
+                  <span>
+                    <svg
+                      width="11"
+                      height="11"
+                      viewBox="0 0 11 11"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M4.5 6H0V4.5H4.5V0H6V4.5H10.5V6H6V10.5H4.5V6V6"
+                        fill="white"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </form>
           </div>
         </div>
       </main>
